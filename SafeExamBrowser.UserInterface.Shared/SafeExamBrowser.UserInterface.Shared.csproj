@@ -82,6 +82,7 @@
     <Compile Include="Utilities\Thumbnail.cs" />
     <Compile Include="Utilities\VisualExtensions.cs" />
     <Compile Include="Utilities\WindowExtensions.cs" />
+    <Compile Include="WatermarkWindow.cs" />
     <Compile Include="WindowGuard.cs" />
   </ItemGroup>
   <ItemGroup>

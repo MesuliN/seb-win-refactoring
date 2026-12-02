@@ -629,7 +629,7 @@ namespace SebWindowsConfig
 			this.groupBoxFunctionKeys.TabIndex = 41;
 			this.groupBoxFunctionKeys.TabStop = false;
 			this.groupBoxFunctionKeys.Text = "Function Keys";
-			this.toolTip1.SetToolTip(this.groupBoxFunctionKeys, "Enable or block function keys. This doesn\'t have any effect on the SEB exit seque" +
+			this.toolTip1.SetToolTip(this.groupBoxFunctionKeys, "Enable or block function keys. This doesn\'t have any effect on the MUT Exam Browser exit seque" +
         "nce. Depending on specific keyboards some function keys cannot be blocked.");
 			// 
 			// checkBoxEnableF1
@@ -1441,7 +1441,7 @@ namespace SebWindowsConfig
 			this.listBoxSebServicePolicy.Name = "listBoxSebServicePolicy";
 			this.listBoxSebServicePolicy.Size = new System.Drawing.Size(512, 43);
 			this.listBoxSebServicePolicy.TabIndex = 0;
-			this.toolTip1.SetToolTip(this.listBoxSebServicePolicy, "Policy that applies when an exam client doesn\'t have the SEB Service running.");
+			this.toolTip1.SetToolTip(this.listBoxSebServicePolicy, "Policy that applies when an exam client doesn\'t have the MUT Exam Browser Service running.");
 			this.listBoxSebServicePolicy.SelectedIndexChanged += new System.EventHandler(this.listBoxSebServicePolicy_SelectedIndexChanged);
 			// 
 			// labelSebServicePolicy
@@ -1575,7 +1575,7 @@ namespace SebWindowsConfig
 			this.comboBoxMinMacOSVersion.Name = "comboBoxMinMacOSVersion";
 			this.comboBoxMinMacOSVersion.Size = new System.Drawing.Size(328, 21);
 			this.comboBoxMinMacOSVersion.TabIndex = 102;
-			this.toolTip1.SetToolTip(this.comboBoxMinMacOSVersion, "SEB refuses to run on an older system version");
+			this.toolTip1.SetToolTip(this.comboBoxMinMacOSVersion, "MUT Exam Browser refuses to run on an older system version");
 			this.comboBoxMinMacOSVersion.SelectedIndexChanged += new System.EventHandler(this.comboBoxMinMacOSVersion_SelectedIndexChanged);
 			this.comboBoxMinMacOSVersion.TextChanged += new System.EventHandler(this.comboBoxMinMacOSVersion_TextChanged);
 			// 
@@ -1605,7 +1605,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowDisplayMirroring.Size = new System.Drawing.Size(263, 17);
 			this.checkBoxAllowDisplayMirroring.TabIndex = 98;
 			this.checkBoxAllowDisplayMirroring.Text = "Allow display mirroring (affects also AirPlay Display)";
-			this.toolTip1.SetToolTip(this.checkBoxAllowDisplayMirroring, "If not selected, SEB prevents to mirror the main display to another (for example " +
+			this.toolTip1.SetToolTip(this.checkBoxAllowDisplayMirroring, "If not selected, MUT Exam Browser prevents to mirror the main display to another (for example " +
         "an AirPlay Display)");
 			this.checkBoxAllowDisplayMirroring.UseVisualStyleBackColor = true;
 			this.checkBoxAllowDisplayMirroring.CheckedChanged += new System.EventHandler(this.checkBoxAllowDisplayMirroring_CheckedChanged);
@@ -1620,7 +1620,7 @@ namespace SebWindowsConfig
 			this.checkBoxDetectStoppedProcess.Size = new System.Drawing.Size(214, 17);
 			this.checkBoxDetectStoppedProcess.TabIndex = 97;
 			this.checkBoxDetectStoppedProcess.Text = "Detect when SEB process was stopped";
-			this.toolTip1.SetToolTip(this.checkBoxDetectStoppedProcess, "SEB displays a lock screen (requiring to enter the quit/unlock password) if it de" +
+			this.toolTip1.SetToolTip(this.checkBoxDetectStoppedProcess, "MUT Exam Browser displays a lock screen (requiring to enter the quit/unlock password) if it de" +
         "tects that its process was stopped, which can indicate manipulation");
 			this.checkBoxDetectStoppedProcess.UseVisualStyleBackColor = true;
 			this.checkBoxDetectStoppedProcess.CheckedChanged += new System.EventHandler(this.checkBoxDetectStoppedProcess_CheckedChanged);
@@ -1651,7 +1651,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowUserAppFolderInstall.Size = new System.Drawing.Size(204, 17);
 			this.checkBoxAllowUserAppFolderInstall.TabIndex = 95;
 			this.checkBoxAllowUserAppFolderInstall.Text = "Allow also user\'s ~/Applications folder";
-			this.toolTip1.SetToolTip(this.checkBoxAllowUserAppFolderInstall, "SEB can also be installed in the Applications folder of the current user (~/Appli" +
+			this.toolTip1.SetToolTip(this.checkBoxAllowUserAppFolderInstall, "MUT Exam Browser can also be installed in the Applications folder of the current user (~/Appli" +
         "cations)");
 			this.checkBoxAllowUserAppFolderInstall.UseVisualStyleBackColor = true;
 			this.checkBoxAllowUserAppFolderInstall.CheckedChanged += new System.EventHandler(this.checkBoxAllowUserAppFolderInstall_CheckedChanged);
@@ -1682,7 +1682,7 @@ namespace SebWindowsConfig
 			this.checkBoxForceAppFolderInstall.Size = new System.Drawing.Size(205, 17);
 			this.checkBoxForceAppFolderInstall.TabIndex = 93;
 			this.checkBoxForceAppFolderInstall.Text = "Force installation in Applications folder";
-			this.toolTip1.SetToolTip(this.checkBoxForceAppFolderInstall, "SEB enforces to be installed in the Applications folder (/Applications)");
+			this.toolTip1.SetToolTip(this.checkBoxForceAppFolderInstall, "MUT Exam Browser enforces to be installed in the Applications folder (/Applications)");
 			this.checkBoxForceAppFolderInstall.UseVisualStyleBackColor = true;
 			this.checkBoxForceAppFolderInstall.CheckedChanged += new System.EventHandler(this.checkBoxForceAppFolderInstall_CheckedChanged);
 			// 
@@ -1696,7 +1696,7 @@ namespace SebWindowsConfig
 			this.checkBoxEnableAppSwitcherCheck.Size = new System.Drawing.Size(220, 17);
 			this.checkBoxEnableAppSwitcherCheck.TabIndex = 94;
 			this.checkBoxEnableAppSwitcherCheck.Text = "Disable app switcher when starting (Mac)";
-			this.toolTip1.SetToolTip(this.checkBoxEnableAppSwitcherCheck, "SEB checks for the command key being held down while SEB is starting up. This pre" +
+			this.toolTip1.SetToolTip(this.checkBoxEnableAppSwitcherCheck, "MUT Exam Browser checks for the command key being held down while MUT Exam Browser is starting up. This pre" +
         "vents using the application switcher to mess with SEB\'s kiosk mode");
 			this.checkBoxEnableAppSwitcherCheck.UseVisualStyleBackColor = true;
 			this.checkBoxEnableAppSwitcherCheck.CheckedChanged += new System.EventHandler(this.checkBoxEnableAppSwitcherCheck_CheckedChanged);
@@ -1813,7 +1813,7 @@ namespace SebWindowsConfig
 			this.groupBox3.TabIndex = 81;
 			this.groupBox3.TabStop = false;
 			this.groupBox3.Text = "Kiosk Mode";
-			this.toolTip1.SetToolTip(this.groupBox3, "The kiosk mode setting reflects how the computer is locked down into SEB.");
+			this.toolTip1.SetToolTip(this.groupBox3, "The kiosk mode setting reflects how the computer is locked down into MUT Exam Browser.");
 			// 
 			// radioNoKiosMode
 			// 
@@ -1825,7 +1825,7 @@ namespace SebWindowsConfig
 			this.radioNoKiosMode.TabIndex = 84;
 			this.radioNoKiosMode.TabStop = true;
 			this.radioNoKiosMode.Text = "None (for debugging only)";
-			this.toolTip1.SetToolTip(this.radioNoKiosMode, "SEB runs without kiosk mode, switching to other applications is possible. Use thi" +
+			this.toolTip1.SetToolTip(this.radioNoKiosMode, "MUT Exam Browser runs without kiosk mode, switching to other applications is possible. Use thi" +
         "s for debugging purposes only.");
 			this.radioNoKiosMode.UseVisualStyleBackColor = true;
 			// 
@@ -1870,7 +1870,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowVirtualMachine.Size = new System.Drawing.Size(185, 17);
 			this.checkBoxAllowVirtualMachine.TabIndex = 1;
 			this.checkBoxAllowVirtualMachine.Text = "Allow to run inside virtual machine";
-			this.toolTip1.SetToolTip(this.checkBoxAllowVirtualMachine, "Indicates if SEB is allowed to run in a virtual machine or not (in order to preve" +
+			this.toolTip1.SetToolTip(this.checkBoxAllowVirtualMachine, "Indicates if MUT Exam Browser is allowed to run in a virtual machine or not (in order to preve" +
         "nt potential manipulation).");
 			this.checkBoxAllowVirtualMachine.UseVisualStyleBackColor = true;
 			this.checkBoxAllowVirtualMachine.CheckedChanged += new System.EventHandler(this.checkBoxAllowVirtualMachine_CheckedChanged);
@@ -2394,7 +2394,7 @@ namespace SebWindowsConfig
 			this.radioButtonUseSebProxySettings.Size = new System.Drawing.Size(135, 17);
 			this.radioButtonUseSebProxySettings.TabIndex = 1;
 			this.radioButtonUseSebProxySettings.Text = "Use SEB proxy settings";
-			this.toolTip1.SetToolTip(this.radioButtonUseSebProxySettings, "Proxy settings provided in these SEB settings are used");
+			this.toolTip1.SetToolTip(this.radioButtonUseSebProxySettings, "Proxy settings provided in these MUT Exam Browser settings are used");
 			this.radioButtonUseSebProxySettings.UseVisualStyleBackColor = true;
 			this.radioButtonUseSebProxySettings.CheckedChanged += new System.EventHandler(this.radioButtonUseSebProxySettings_CheckedChanged);
 			// 
@@ -2617,7 +2617,7 @@ namespace SebWindowsConfig
 			this.textBoxPermittedProcessOriginalName.Name = "textBoxPermittedProcessOriginalName";
 			this.textBoxPermittedProcessOriginalName.Size = new System.Drawing.Size(565, 20);
 			this.textBoxPermittedProcessOriginalName.TabIndex = 95;
-			this.toolTip1.SetToolTip(this.textBoxPermittedProcessOriginalName, "If the Original Name file metadata is available, SEB will prioritize this string " +
+			this.toolTip1.SetToolTip(this.textBoxPermittedProcessOriginalName, "If the Original Name file metadata is available, MUT Exam Browser will prioritize this string " +
         "over the executable file name string.");
 			this.textBoxPermittedProcessOriginalName.TextChanged += new System.EventHandler(this.textBoxPermittedProcessOriginalName_TextChanged);
 			// 
@@ -2907,7 +2907,7 @@ namespace SebWindowsConfig
 			this.checkBoxPermittedProcessAutohide.TabIndex = 11;
 			this.checkBoxPermittedProcessAutohide.Text = "Allow running in background";
 			this.checkBoxPermittedProcessAutohide.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-			this.toolTip1.SetToolTip(this.checkBoxPermittedProcessAutohide, "Allow the permitted process to already be running when SEB starts. Such a process" +
+			this.toolTip1.SetToolTip(this.checkBoxPermittedProcessAutohide, "Allow the permitted process to already be running when MUT Exam Browser starts. Such a process" +
         " can\'t have an icon in the taskbar.");
 			this.checkBoxPermittedProcessAutohide.UseVisualStyleBackColor = true;
 			this.checkBoxPermittedProcessAutohide.CheckedChanged += new System.EventHandler(this.checkBoxPermittedProcessAutohide_CheckedChanged);
@@ -2921,7 +2921,7 @@ namespace SebWindowsConfig
 			this.checkBoxPermittedProcessAutostart.Size = new System.Drawing.Size(68, 17);
 			this.checkBoxPermittedProcessAutostart.TabIndex = 10;
 			this.checkBoxPermittedProcessAutostart.Text = "Autostart";
-			this.toolTip1.SetToolTip(this.checkBoxPermittedProcessAutostart, "Start the process automatically together with SEB.");
+			this.toolTip1.SetToolTip(this.checkBoxPermittedProcessAutostart, "Start the process automatically together with MUT Exam Browser.");
 			this.checkBoxPermittedProcessAutostart.UseVisualStyleBackColor = true;
 			this.checkBoxPermittedProcessAutostart.CheckedChanged += new System.EventHandler(this.checkBoxPermittedProcessAutostart_CheckedChanged);
 			// 
@@ -3297,7 +3297,7 @@ namespace SebWindowsConfig
 			this.checkBoxMonitorProcesses.Size = new System.Drawing.Size(211, 17);
 			this.checkBoxMonitorProcesses.TabIndex = 0;
 			this.checkBoxMonitorProcesses.Text = "Monitor processes while SEB is running";
-			this.toolTip1.SetToolTip(this.checkBoxMonitorProcesses, "SEB monitors which processes/applications are running during an exam. Those which" +
+			this.toolTip1.SetToolTip(this.checkBoxMonitorProcesses, "MUT Exam Browser monitors which processes/applications are running during an exam. Those which" +
         " are not permitted are hiddden, those which are prohibited will be closed/killed" +
         ".");
 			this.checkBoxMonitorProcesses.UseVisualStyleBackColor = true;
@@ -3350,7 +3350,7 @@ namespace SebWindowsConfig
 			this.checkBoxUseStartUrlQuery.Size = new System.Drawing.Size(133, 17);
 			this.checkBoxUseStartUrlQuery.TabIndex = 0;
 			this.checkBoxUseStartUrlQuery.Text = "Allow Query Parameter";
-			this.toolTip1.SetToolTip(this.checkBoxUseStartUrlQuery, "If a seb(s):// link contains an additional query string, SEB appends it to the ex" +
+			this.toolTip1.SetToolTip(this.checkBoxUseStartUrlQuery, "If a seb(s):// link contains an additional query string, MUT Exam Browser appends it to the ex" +
         "am\'s Start URL");
 			this.checkBoxUseStartUrlQuery.UseVisualStyleBackColor = true;
 			this.checkBoxUseStartUrlQuery.CheckedChanged += new System.EventHandler(this.checkBoxUseStartUrlQuery_CheckedChanged);
@@ -3576,7 +3576,7 @@ namespace SebWindowsConfig
 			this.checkBoxResetOnQuitUrl.TabIndex = 115;
 			this.checkBoxResetOnQuitUrl.Text = "Restart session instead of quitting. To end an active user session, both options " +
     "of \"Session Handling\" must be activated!";
-			this.toolTip1.SetToolTip(this.checkBoxResetOnQuitUrl, "Session in SEB is restarted after the quit URL has been detected, instead of quit" +
+			this.toolTip1.SetToolTip(this.checkBoxResetOnQuitUrl, "Session in MUT Exam Browser is restarted after the quit URL has been detected, instead of quit" +
         "ting SEB");
 			this.checkBoxResetOnQuitUrl.UseVisualStyleBackColor = true;
 			this.checkBoxResetOnQuitUrl.CheckedChanged += new System.EventHandler(this.checkBoxResetOnQuitUrl_CheckedChanged);
@@ -3591,7 +3591,7 @@ namespace SebWindowsConfig
 			this.checkBoxQuitURLConfirm.Size = new System.Drawing.Size(153, 17);
 			this.checkBoxQuitURLConfirm.TabIndex = 114;
 			this.checkBoxQuitURLConfirm.Text = "Ask user to confirm quitting";
-			this.toolTip1.SetToolTip(this.checkBoxQuitURLConfirm, "The user is asked to confirm quitting SEB after the quit URL has been detected by" +
+			this.toolTip1.SetToolTip(this.checkBoxQuitURLConfirm, "The user is asked to confirm quitting MUT Exam Browser after the quit URL has been detected by" +
         " SEB. If disabled, SEB quits without displaying any dialog.");
 			this.checkBoxQuitURLConfirm.UseVisualStyleBackColor = true;
 			this.checkBoxQuitURLConfirm.CheckedChanged += new System.EventHandler(this.checkBoxQuitURLConfirm_CheckedChanged);
@@ -3721,7 +3721,7 @@ namespace SebWindowsConfig
 			this.checkBoxSendBrowserExamKey.Size = new System.Drawing.Size(243, 17);
 			this.checkBoxSendBrowserExamKey.TabIndex = 2;
 			this.checkBoxSendBrowserExamKey.Text = "Use Browser Exam Key and Configuration Key";
-			this.toolTip1.SetToolTip(this.checkBoxSendBrowserExamKey, "Send Browser Exam Key in an HTTP header to authenticate the SEB client and its se" +
+			this.toolTip1.SetToolTip(this.checkBoxSendBrowserExamKey, "Send Browser Exam Key in an HTTP header to authenticate the MUT Exam Browser client and its se" +
         "ttings to a compatible exam system.");
 			this.checkBoxSendBrowserExamKey.UseVisualStyleBackColor = true;
 			this.checkBoxSendBrowserExamKey.CheckedChanged += new System.EventHandler(this.checkBoxSendBrowserExamKey_CheckedChanged);
@@ -3916,7 +3916,7 @@ namespace SebWindowsConfig
 			this.listBoxChooseFileToUploadPolicy.Name = "listBoxChooseFileToUploadPolicy";
 			this.listBoxChooseFileToUploadPolicy.Size = new System.Drawing.Size(348, 43);
 			this.listBoxChooseFileToUploadPolicy.TabIndex = 2;
-			this.toolTip1.SetToolTip(this.listBoxChooseFileToUploadPolicy, "SEB can let users choose the file to upload or automatically use the same file wh" +
+			this.toolTip1.SetToolTip(this.listBoxChooseFileToUploadPolicy, "MUT Exam Browser can let users choose the file to upload or automatically use the same file wh" +
         "ich was downloaded before. If not found, a file requester or an error is present" +
         "ed depending on this setting.");
 			this.listBoxChooseFileToUploadPolicy.SelectedIndexChanged += new System.EventHandler(this.listBoxChooseFileToUploadPolicy_SelectedIndexChanged);
@@ -3941,7 +3941,7 @@ namespace SebWindowsConfig
 			this.checkBoxDownloadPDFFiles.Size = new System.Drawing.Size(270, 17);
 			this.checkBoxDownloadPDFFiles.TabIndex = 3;
 			this.checkBoxDownloadPDFFiles.Text = "Download PDF files instead of displaying them inline";
-			this.toolTip1.SetToolTip(this.checkBoxDownloadPDFFiles, "PDF files will not be displayed by SEB but downloaded and openend (if \"Open files" +
+			this.toolTip1.SetToolTip(this.checkBoxDownloadPDFFiles, "PDF files will not be displayed by MUT Exam Browser but downloaded and openend (if \"Open files" +
         " after downloading\" is active!) by the application set in Finder (usually Previe" +
         "w or Adobe Acrobat).");
 			this.checkBoxDownloadPDFFiles.UseVisualStyleBackColor = true;
@@ -4188,7 +4188,7 @@ namespace SebWindowsConfig
 			this.textBoxBrowserSuffix.Name = "textBoxBrowserSuffix";
 			this.textBoxBrowserSuffix.Size = new System.Drawing.Size(214, 19);
 			this.textBoxBrowserSuffix.TabIndex = 123;
-			this.toolTip1.SetToolTip(this.textBoxBrowserSuffix, "This text is appended to the title string of any SEB browser window.");
+			this.toolTip1.SetToolTip(this.textBoxBrowserSuffix, "This text is appended to the title string of any MUT Exam Browser browser window.");
 			this.textBoxBrowserSuffix.Visible = false;
 			this.textBoxBrowserSuffix.TextChanged += new System.EventHandler(this.textBoxBrowserSuffix_TextChanged);
 			// 
@@ -4614,7 +4614,7 @@ namespace SebWindowsConfig
 			this.checkBoxUseSebWithoutBrowser.Size = new System.Drawing.Size(185, 17);
 			this.checkBoxUseSebWithoutBrowser.TabIndex = 4;
 			this.checkBoxUseSebWithoutBrowser.Text = "Use SEB without browser window";
-			this.toolTip1.SetToolTip(this.checkBoxUseSebWithoutBrowser, "When SEB browser is disabled, no browser window is openend. Use this option with " +
+			this.toolTip1.SetToolTip(this.checkBoxUseSebWithoutBrowser, "When MUT Exam Browser browser is disabled, no browser window is openend. Use this option with " +
         "specific third party applications allowed.");
 			this.checkBoxUseSebWithoutBrowser.UseVisualStyleBackColor = true;
 			this.checkBoxUseSebWithoutBrowser.CheckedChanged += new System.EventHandler(this.checkBoxUseSebWithoutBrowser_CheckedChanged);
@@ -4864,7 +4864,7 @@ namespace SebWindowsConfig
 			this.addDictionaryButton.Size = new System.Drawing.Size(105, 23);
 			this.addDictionaryButton.TabIndex = 1;
 			this.addDictionaryButton.Text = "Add Dictionary...";
-			this.toolTip1.SetToolTip(this.addDictionaryButton, "SEB containts dictionaries with a compatible license, others can be embedded to c" +
+			this.toolTip1.SetToolTip(this.addDictionaryButton, "MUT Exam Browser containts dictionaries with a compatible license, others can be embedded to c" +
         "onfig files.");
 			this.addDictionaryButton.UseVisualStyleBackColor = true;
 			this.addDictionaryButton.Click += new System.EventHandler(this.addDictionaryButton_Click);
@@ -4929,7 +4929,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowSpellCheck.Size = new System.Drawing.Size(252, 17);
 			this.checkBoxAllowSpellCheck.TabIndex = 67;
 			this.checkBoxAllowSpellCheck.Text = "Allow spell checking (Win supports English only)";
-			this.toolTip1.SetToolTip(this.checkBoxAllowSpellCheck, "Spell checking in the SEB browser underlines incorrectly spelled words and displa" +
+			this.toolTip1.SetToolTip(this.checkBoxAllowSpellCheck, "Spell checking in the MUT Exam Browser browser underlines incorrectly spelled words and displa" +
         "ys word suggestions (right mouse button needs to be enabled in Hooked Keys tab)." +
         "");
 			this.checkBoxAllowSpellCheck.UseVisualStyleBackColor = true;
@@ -4969,7 +4969,7 @@ namespace SebWindowsConfig
 			this.checkBoxEnableAudioControl.Size = new System.Drawing.Size(122, 17);
 			this.checkBoxEnableAudioControl.TabIndex = 86;
 			this.checkBoxEnableAudioControl.Text = "Show audio controls";
-			this.toolTip1.SetToolTip(this.checkBoxEnableAudioControl, "Displays an audio control in the SEB taskbar");
+			this.toolTip1.SetToolTip(this.checkBoxEnableAudioControl, "Displays an audio control in the MUT Exam Browser taskbar");
 			this.checkBoxEnableAudioControl.UseVisualStyleBackColor = true;
 			this.checkBoxEnableAudioControl.CheckedChanged += new System.EventHandler(this.checkBoxEnableAudioControl_CheckedChanged);
 			// 
@@ -4982,7 +4982,7 @@ namespace SebWindowsConfig
 			this.checkBoxSetVolumeLevel.Size = new System.Drawing.Size(130, 17);
 			this.checkBoxSetVolumeLevel.TabIndex = 88;
 			this.checkBoxSetVolumeLevel.Text = "Set initial volume level";
-			this.toolTip1.SetToolTip(this.checkBoxSetVolumeLevel, "Volume level after starting SEB/the exam");
+			this.toolTip1.SetToolTip(this.checkBoxSetVolumeLevel, "Volume level after starting MUT Exam Browser/the exam");
 			this.checkBoxSetVolumeLevel.UseVisualStyleBackColor = true;
 			this.checkBoxSetVolumeLevel.CheckedChanged += new System.EventHandler(this.checkBoxSetVolumeLevel_CheckedChanged);
 			// 
@@ -4995,7 +4995,7 @@ namespace SebWindowsConfig
 			this.checkBoxMuteAudio.Size = new System.Drawing.Size(129, 17);
 			this.checkBoxMuteAudio.TabIndex = 87;
 			this.checkBoxMuteAudio.Text = "Mute audio on startup";
-			this.toolTip1.SetToolTip(this.checkBoxMuteAudio, "When SEB/the exam starts, audio is muted");
+			this.toolTip1.SetToolTip(this.checkBoxMuteAudio, "When MUT Exam Browser/the exam starts, audio is muted");
 			this.checkBoxMuteAudio.UseVisualStyleBackColor = true;
 			this.checkBoxMuteAudio.CheckedChanged += new System.EventHandler(this.checkBoxMuteAudio_CheckedChanged);
 			// 
@@ -5118,7 +5118,7 @@ namespace SebWindowsConfig
 			this.checkBoxShowVerificatorButton.Size = new System.Drawing.Size(133, 17);
 			this.checkBoxShowVerificatorButton.TabIndex = 83;
 			this.checkBoxShowVerificatorButton.Text = "Show QR verify button";
-			this.toolTip1.SetToolTip(this.checkBoxShowVerificatorButton, "Shows button to display QR code for SEB Verificator");
+			this.toolTip1.SetToolTip(this.checkBoxShowVerificatorButton, "Shows button to display QR code for MUT Exam Browser Verificator");
 			this.checkBoxShowVerificatorButton.UseVisualStyleBackColor = true;
 			this.checkBoxShowVerificatorButton.CheckedChanged += new System.EventHandler(this.checkBoxShowVerificatorButton_CheckedChanged);
 			// 
@@ -5143,7 +5143,7 @@ namespace SebWindowsConfig
 			this.checkBoxShowTaskBar.Size = new System.Drawing.Size(126, 17);
 			this.checkBoxShowTaskBar.TabIndex = 5;
 			this.checkBoxShowTaskBar.Text = "Show taskbar / dock";
-			this.toolTip1.SetToolTip(this.checkBoxShowTaskBar, "The SEB taskbar shows and switches between open browser windows, allowed resource" +
+			this.toolTip1.SetToolTip(this.checkBoxShowTaskBar, "The MUT Exam Browser taskbar shows and switches between open browser windows, allowed resource" +
         "s and applications and displays additional controls");
 			this.checkBoxShowTaskBar.UseVisualStyleBackColor = true;
 			this.checkBoxShowTaskBar.CheckedChanged += new System.EventHandler(this.checkBoxShowTaskBar_CheckedChanged);
@@ -5170,7 +5170,7 @@ namespace SebWindowsConfig
 			this.comboBoxTaskBarHeight.Name = "comboBoxTaskBarHeight";
 			this.comboBoxTaskBarHeight.Size = new System.Drawing.Size(92, 21);
 			this.comboBoxTaskBarHeight.TabIndex = 6;
-			this.toolTip1.SetToolTip(this.comboBoxTaskBarHeight, "Height of SEB dock/taskbar in points/pixels");
+			this.toolTip1.SetToolTip(this.comboBoxTaskBarHeight, "Height of MUT Exam Browser dock/taskbar in points/pixels");
 			this.comboBoxTaskBarHeight.Visible = false;
 			this.comboBoxTaskBarHeight.SelectedIndexChanged += new System.EventHandler(this.comboBoxTaskBarHeight_SelectedIndexChanged);
 			this.comboBoxTaskBarHeight.TextUpdate += new System.EventHandler(this.comboBoxTaskBarHeight_TextUpdate);
@@ -5325,7 +5325,7 @@ namespace SebWindowsConfig
 			this.checkBoxEnableTouchExit.Size = new System.Drawing.Size(108, 17);
 			this.checkBoxEnableTouchExit.TabIndex = 65;
 			this.checkBoxEnableTouchExit.Text = "Enable touch exit";
-			this.toolTip1.SetToolTip(this.checkBoxEnableTouchExit, "SEB can be quit with a swipe down from the upper display edge.");
+			this.toolTip1.SetToolTip(this.checkBoxEnableTouchExit, "MUT Exam Browser can be quit with a swipe down from the upper display edge.");
 			this.checkBoxEnableTouchExit.UseVisualStyleBackColor = true;
 			this.checkBoxEnableTouchExit.Visible = false;
 			this.checkBoxEnableTouchExit.CheckedChanged += new System.EventHandler(this.checkBoxEnableTouchExit_CheckedChanged);
@@ -5339,7 +5339,7 @@ namespace SebWindowsConfig
 			this.radioButtonUseBrowserWindow.Size = new System.Drawing.Size(123, 17);
 			this.radioButtonUseBrowserWindow.TabIndex = 0;
 			this.radioButtonUseBrowserWindow.Text = "Use browser window";
-			this.toolTip1.SetToolTip(this.radioButtonUseBrowserWindow, "Use a window for the SEB browser which can be scaled and moved around, also to an" +
+			this.toolTip1.SetToolTip(this.radioButtonUseBrowserWindow, "Use a window for the MUT Exam Browser browser which can be scaled and moved around, also to an" +
         "other screen when available.");
 			this.radioButtonUseBrowserWindow.UseVisualStyleBackColor = true;
 			this.radioButtonUseBrowserWindow.CheckedChanged += new System.EventHandler(this.radioButtonUseBrowserWindow_CheckedChanged);
@@ -5353,7 +5353,7 @@ namespace SebWindowsConfig
 			this.radioButtonUseFullScreenMode.Size = new System.Drawing.Size(124, 17);
 			this.radioButtonUseFullScreenMode.TabIndex = 1;
 			this.radioButtonUseFullScreenMode.Text = "Use full screen mode";
-			this.toolTip1.SetToolTip(this.radioButtonUseFullScreenMode, "Display the SEB browser full screen.");
+			this.toolTip1.SetToolTip(this.radioButtonUseFullScreenMode, "Display the MUT Exam Browser browser full screen.");
 			this.radioButtonUseFullScreenMode.UseVisualStyleBackColor = true;
 			this.radioButtonUseFullScreenMode.CheckedChanged += new System.EventHandler(this.radioButtonUseFullScreenMode_CheckedChanged);
 			// 
@@ -5556,7 +5556,7 @@ namespace SebWindowsConfig
 			this.buttonApplyAndStartSEB.Size = new System.Drawing.Size(143, 32);
 			this.buttonApplyAndStartSEB.TabIndex = 70;
 			this.buttonApplyAndStartSEB.Text = "Apply and Start SEB";
-			this.toolTip1.SetToolTip(this.buttonApplyAndStartSEB, "Save current settings and start SEB using them");
+			this.toolTip1.SetToolTip(this.buttonApplyAndStartSEB, "Save current settings and start MUT Exam Browser using them");
 			this.buttonApplyAndStartSEB.UseVisualStyleBackColor = true;
 			this.buttonApplyAndStartSEB.Visible = false;
 			this.buttonApplyAndStartSEB.Click += new System.EventHandler(this.buttonApplyAndStartSEB_Click);
@@ -5793,7 +5793,7 @@ namespace SebWindowsConfig
 			this.buttonRevertToDefaultSettings.Size = new System.Drawing.Size(143, 32);
 			this.buttonRevertToDefaultSettings.TabIndex = 6;
 			this.buttonRevertToDefaultSettings.Text = "Default Settings";
-			this.toolTip1.SetToolTip(this.buttonRevertToDefaultSettings, "Revert current settings to SEB defaults");
+			this.toolTip1.SetToolTip(this.buttonRevertToDefaultSettings, "Revert current settings to MUT Exam Browser defaults");
 			this.buttonRevertToDefaultSettings.UseVisualStyleBackColor = true;
 			this.buttonRevertToDefaultSettings.Click += new System.EventHandler(this.buttonRevertToDefaultSettings_Click);
 			// 
@@ -5948,7 +5948,7 @@ namespace SebWindowsConfig
 			this.checkBoxIgnoreExitKeys.Size = new System.Drawing.Size(100, 17);
 			this.checkBoxIgnoreExitKeys.TabIndex = 8;
 			this.checkBoxIgnoreExitKeys.Text = "Ignore exit keys";
-			this.toolTip1.SetToolTip(this.checkBoxIgnoreExitKeys, "SEB ignores the exit keys and can only be quit manually by entering the quit pass" +
+			this.toolTip1.SetToolTip(this.checkBoxIgnoreExitKeys, "MUT Exam Browser ignores the exit keys and can only be quit manually by entering the quit pass" +
         "word (click Quit button in SEB taskbar, press Ctrl-Q or click the main browser w" +
         "indow close button).");
 			this.checkBoxIgnoreExitKeys.UseVisualStyleBackColor = true;
@@ -5976,7 +5976,7 @@ namespace SebWindowsConfig
 			this.labelSebServerURL.Name = "labelSebServerURL";
 			this.labelSebServerURL.Size = new System.Drawing.Size(87, 13);
 			this.labelSebServerURL.TabIndex = 47;
-			this.labelSebServerURL.Text = "SEB Server URL";
+			this.labelSebServerURL.Text = "MUT Server URL";
 			this.labelSebServerURL.Visible = false;
 			// 
 			// textBoxSebServerURL
@@ -6040,7 +6040,7 @@ namespace SebWindowsConfig
 			this.textBoxQuitPassword.PasswordChar = '●';
 			this.textBoxQuitPassword.Size = new System.Drawing.Size(180, 19);
 			this.textBoxQuitPassword.TabIndex = 4;
-			this.toolTip1.SetToolTip(this.textBoxQuitPassword, "This password is prompted when users try to quit SEB and when the restart exam bu" +
+			this.toolTip1.SetToolTip(this.textBoxQuitPassword, "This password is prompted when users try to quit MUT Exam Browser and when the restart exam bu" +
         "tton is pressed. Not prompted when using a quit link");
 			this.textBoxQuitPassword.WordWrap = false;
 			this.textBoxQuitPassword.TextChanged += new System.EventHandler(this.textBoxQuitPassword_TextChanged);
@@ -6053,7 +6053,7 @@ namespace SebWindowsConfig
 			this.textBoxStartURL.Name = "textBoxStartURL";
 			this.textBoxStartURL.Size = new System.Drawing.Size(402, 19);
 			this.textBoxStartURL.TabIndex = 0;
-			this.toolTip1.SetToolTip(this.textBoxStartURL, "Full URL (starting with http:// or https://) of the page to open when SEB is star" +
+			this.toolTip1.SetToolTip(this.textBoxStartURL, "Full URL (starting with http:// or https://) of the page to open when MUT Exam Browser is star" +
         "ted.");
 			this.textBoxStartURL.TextChanged += new System.EventHandler(this.textBoxStartURL_TextChanged);
 			// 
@@ -6123,7 +6123,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowQuit.Size = new System.Drawing.Size(130, 17);
 			this.checkBoxAllowQuit.TabIndex = 6;
 			this.checkBoxAllowQuit.Text = "Allow user to quit SEB";
-			this.toolTip1.SetToolTip(this.checkBoxAllowQuit, "Users can quit SEB with Control-Q, window close or quit button. Otherwise use a q" +
+			this.toolTip1.SetToolTip(this.checkBoxAllowQuit, "Users can quit MUT Exam Browser with Control-Q, window close or quit button. Otherwise use a q" +
         "uit link in your exam system or shutdown/restart the computer.");
 			this.checkBoxAllowQuit.UseVisualStyleBackColor = true;
 			this.checkBoxAllowQuit.CheckedChanged += new System.EventHandler(this.checkBoxAllowQuit_CheckedChanged);
@@ -6341,7 +6341,7 @@ namespace SebWindowsConfig
 			this.MaximizeBox = false;
 			this.Name = "SebWindowsConfigForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "SEB Windows Configuration Editor";
+			this.Text = "MUT Exam Browser Configuration Editor";
 			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.SebWindowsConfigForm_FormClosing);
 			this.Load += new System.EventHandler(this.SebWindowsConfigForm_Load);
 			this.DragDrop += new System.Windows.Forms.DragEventHandler(this.SebWindowsConfigForm_DragDrop);

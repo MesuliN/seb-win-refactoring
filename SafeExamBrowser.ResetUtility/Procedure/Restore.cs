@@ -125,7 +125,7 @@ namespace SafeExamBrowser.ResetUtility.Procedure
 
 			Console.ForegroundColor = ForegroundColor;
 			Console.WriteLine();
-			Console.WriteLine("Some configuration values may be user specific. In order to restore these values, the user who used SEB needs to be logged in.");
+			Console.WriteLine("Some configuration values may be user specific. In order to restore these values, the user who used MUT Exam Browser needs to be logged in.");
 		}
 
 		private void HandleSuccess()

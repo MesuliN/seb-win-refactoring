@@ -28,6 +28,7 @@ using SafeExamBrowser.UserInterface.Contracts.Browser.Events;
 using SafeExamBrowser.UserInterface.Contracts.Windows;
 using SafeExamBrowser.UserInterface.Contracts.Windows.Events;
 using SafeExamBrowser.UserInterface.Desktop.Controls.Browser;
+using SafeExamBrowser.UserInterface.Shared;
 using SafeExamBrowser.UserInterface.Shared.Utilities;
 
 namespace SafeExamBrowser.UserInterface.Desktop.Windows
@@ -46,6 +47,7 @@ namespace SafeExamBrowser.UserInterface.Desktop.Windows
 		private WindowClosingEventHandler closing;
 		private bool browserControlGetsFocusFromTaskbar;
 		private IInputElement tabKeyDownFocusElement;
+		private WatermarkWindow watermarkOverlay;
 
 		private WindowSettings WindowSettings
 		{
@@ -427,6 +429,7 @@ namespace SafeExamBrowser.UserInterface.Desktop.Windows
 			ApplySettings();
 			LoadIcons();
 			LoadText();
+			watermarkOverlay = new WatermarkWindow(this, BrowserControlHost, new Uri("pack://application:,,,/SafeExamBrowser.UserInterface.Desktop;component/Images/MutWatermark.png"));
 		}
 
 		private void RegisterEvents()

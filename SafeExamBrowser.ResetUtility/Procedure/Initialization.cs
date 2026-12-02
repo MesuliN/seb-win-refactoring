@@ -82,12 +82,12 @@ namespace SafeExamBrowser.ResetUtility.Procedure
 
 			if (isRunning)
 			{
-				Logger.Error("SEB is currently running! Terminating...");
-				ShowError("This application must not be run while SEB is running! Press any key to exit...");
+				Logger.Error("MUT Exam Browser is currently running! Terminating...");
+				ShowError("This application must not be run while MUT Exam Browser is running! Press any key to exit...");
 			}
 			else
 			{
-				Logger.Info("SEB is currently not running.");
+				Logger.Info("MUT Exam Browser is currently not running.");
 			}
 
 			return !isRunning;

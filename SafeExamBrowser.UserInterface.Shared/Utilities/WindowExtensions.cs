@@ -15,6 +15,7 @@ namespace SafeExamBrowser.UserInterface.Shared.Utilities
 {
 	public static class WindowExtensions
 	{
+		private const int GWL_EXSTYLE = -20;
 		private const int GWL_STYLE = -16;
 		private const uint MF_BYCOMMAND = 0x0;
 		private const uint MF_ENABLED = 0x0;
@@ -22,6 +23,9 @@ namespace SafeExamBrowser.UserInterface.Shared.Utilities
 		private const uint SC_CLOSE = 0xF060;
 		private const uint SWP_SHOWWINDOW = 0x40;
 		private const uint WDA_EXCLUDEFROMCAPTURE = 0x11;
+		private const int WS_EX_NOACTIVATE = 0x08000000;
+		private const int WS_EX_TOOLWINDOW = 0x00000080;
+		private const int WS_EX_TRANSPARENT = 0x00000020;
 		private const int WS_SYSMENU = 0x80000;
 
 		private static readonly IntPtr HWND_BOTTOM = new IntPtr(1);
@@ -73,6 +77,14 @@ namespace SafeExamBrowser.UserInterface.Shared.Utilities
 			var style = GetWindowLong(helper.Handle, GWL_STYLE) & ~WS_SYSMENU;
 
 			SetWindowLong(helper.Handle, GWL_STYLE, style);
+		}
+
+		public static void MakeClickThrough(this Window window)
+		{
+			var helper = new WindowInteropHelper(window);
+			var exStyle = GetWindowLong(helper.Handle, GWL_EXSTYLE) | WS_EX_TRANSPARENT | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE;
+
+			SetWindowLong(helper.Handle, GWL_EXSTYLE, exStyle);
 		}
 
 		public static void MoveToBackground(this Window window)

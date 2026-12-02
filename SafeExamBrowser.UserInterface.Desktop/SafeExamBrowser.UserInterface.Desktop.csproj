@@ -599,6 +599,9 @@
     <Resource Include="Images\LogNotification.ico" />
   </ItemGroup>
   <ItemGroup>
+    <Resource Include="Images\MutWatermark.png" />
+  </ItemGroup>
+  <ItemGroup>
     <Resource Include="Images\SafeExamBrowser.ico" />
   </ItemGroup>
   <ItemGroup>

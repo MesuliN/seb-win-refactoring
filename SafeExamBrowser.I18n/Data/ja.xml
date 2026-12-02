@@ -478,7 +478,7 @@
         無効なSEBバージョン
     </Entry>
     <Entry key="MessageBox_VersionRestrictionMinimum">
-        SEB [%%_VERSION_%%] 以降
+        MUT Exam Browser [%%_VERSION_%%] 以降
     </Entry>
     <Entry key="MessageBox_VideoProctoringDisclaimer">
         現在のセッションは、個別に設定されたサーバーに送信されるライブビデオおよびオーディオストリームを使用してリモート監視されます。プライバシーポリシーについては、試験監督者にお尋ねください。SEB自体は集中型のSEB監視サーバーには接続しません。どの監視サービス/サーバーを使用するかは試験提供者が決定します。
